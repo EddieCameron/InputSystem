@@ -1956,6 +1956,9 @@ namespace UnityEngine.InputSystem.UI
                         pointer.rightButton.OnEndFrame();
                         pointer.middleButton.OnEndFrame();
                     }
+                    
+                    // update entry in pointer ids list as well
+                    m_PointerIds[m_CurrentPointerIndex] = pointerId;
                 }
 
                 if (pointerType == UIPointerType.Touch)
